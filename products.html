@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>夏季系列 | AURA Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .filter-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .filter-group {
+            display: flex;
+            gap: 24px;
+        }
+        .filter-item {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            cursor: pointer;
+            color: #888;
+            transition: color 0.3s;
+        }
+        .filter-item.active {
+            color: var(--primary-black);
+            border-bottom: 1px solid var(--primary-black);
+        }
+        .sort-select {
+            border: none;
+            background: transparent;
+            font-family: inherit;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            outline: none;
+        }
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 80px;
+        }
+        .page-num {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--border-color);
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+        .page-num.active {
+            background: var(--primary-black);
+            color: white;
+            border-color: var(--primary-black);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header (Same as Index) -->
+    <header>
+        <div class="logo"><a href="index.html">AURA</a></div>
+        <nav>
+            <ul>
+                <li><a href="products.html" class="active" style="color: var(--accent-gold);">所有系列</a></li>
+                <li><a href="#">女裝</a></li>
+                <li><a href="#">男裝</a></li>
+                <li><a href="#">配飾</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <span>🔍</span>
+            <span>👤</span>
+            <span>🛒</span>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 80px; padding-bottom: 128px;">
+        <p class="label-caps" style="color: #888; margin-bottom: 8px;">Collections</p>
+        <h1 style="font-size: 48px; margin-bottom: 40px;">夏季系列</h1>
+        
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+            <div class="filter-group">
+                <span class="filter-item active">所有</span>
+                <span class="filter-item">上衣</span>
+                <span class="filter-item">洋裝</span>
+                <span class="filter-item">褲裝</span>
+            </div>
+            <div>
+                <select class="sort-select">
+                    <option>排序依據: 最新上架</option>
+                    <option>價格: 由高到低</option>
+                    <option>價格: 由低到高</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+            <!-- Reuse product cards, 8 total -->
+            <div class="product-card" onclick="location.href='product-detail.html'">
+                <div class="product-img-wrapper"><img src="img/prod_blazer.png"></div>
+                <div class="product-info"><p class="product-name">AURA 經典修身西裝外套</p><p class="product-price">NT$ 3,580</p></div>
+            </div>
+            <div class="product-card" onclick="location.href='product-detail.html'">
+                <div class="product-img-wrapper"><img src="img/cat_women.png"></div>
+                <div class="product-info"><p class="product-name">亞麻混紡極簡洋裝</p><p class="product-price">NT$ 2,480</p></div>
+            </div>
+            <div class="product-card" onclick="location.href='product-detail.html'">
+                <div class="product-img-wrapper"><img src="img/cat_men.png"></div>
+                <div class="product-info"><p class="product-name">絲綢感立領襯衫</p><p class="product-price">NT$ 1,880</p></div>
+            </div>
+            <div class="product-card" onclick="location.href='product-detail.html'">
+                <div class="product-img-wrapper"><img src="img/cat_acc.png"></div>
+                <div class="product-info"><p class="product-name">手工皮革簡約手袋</p><p class="product-price">NT$ 4,280</p></div>
+            </div>
+            <!-- More items for the grid -->
+            <div class="product-card" onclick="location.href='product-detail.html'">
+                <div class="product-img-wrapper"><img src="img/prod_blazer.png"></div>
+                <div class="product-info"><p class="product-name">羊毛混紡西裝長褲</p><p class="product-price">NT$ 2,280</p></div>
+            </div>
+            <div class="product-card" onclick="location.href='product-detail.html'">
+                <div class="product-img-wrapper"><img src="img/cat_women.png"></div>
+                <div class="product-info"><p class="product-name">無袖純棉坦克背心</p><p class="product-price">NT$ 980</p></div>
+            </div>
+            <div class="product-card" onclick="location.href='product-detail.html'">
+                <div class="product-img-wrapper"><img src="img/cat_men.png"></div>
+                <div class="product-info"><p class="product-name">高質感莫代爾 T-Shirt</p><p class="product-price">NT$ 1,280</p></div>
+            </div>
+            <div class="product-card" onclick="location.href='product-detail.html'">
+                <div class="product-img-wrapper"><img src="img/cat_acc.png"></div>
+                <div class="product-info"><p class="product-name">極簡金屬感皮帶</p><p class="product-price">NT$ 1,580</p></div>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <a href="#" class="page-num active">1</a>
+            <a href="#" class="page-num">2</a>
+            <a href="#" class="page-num">3</a>
+            <a href="#" class="page-num" style="border: none;">Next &rarr;</a>
+        </div>
+    </main>
+
+    <!-- Footer (Same as Index) -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="color: white; margin-bottom: 24px;">AURA</div>
+                    <p style="font-size: 14px; color: #888; line-height: 2;">探索極簡美學，定義您的獨格。</p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速連結</h4>
+                    <ul><li>關於我們</li><li>配送資訊</li><li>退換貨政策</li></ul>
+                </div>
+                <div class="footer-col">
+                    <h4>追蹤我們</h4>
+                    <ul><li>Instagram</li><li>Facebook</li></ul>
+                </div>
+                <div class="footer-col newsletter">
+                    <h4>訂閱電子報</h4>
+                    <input type="email" placeholder="您的電子郵件地址">
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AURA Fashion. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

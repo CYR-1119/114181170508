@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA 經典修身西裝外套 | AURA Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .detail-container {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 64px;
+            margin-top: 64px;
+        }
+        .image-gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .main-img {
+            width: 100%;
+            aspect-ratio: 4/5;
+            background: #eee;
+            overflow: hidden;
+        }
+        .main-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .thumb-row {
+            display: flex;
+            gap: 16px;
+        }
+        .thumb {
+            width: 80px;
+            height: 100px;
+            background: #eee;
+            cursor: pointer;
+            border: 1px solid transparent;
+        }
+        .thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .thumb.active {
+            border-color: var(--primary-black);
+        }
+        .info-col {
+            position: sticky;
+            top: 144px;
+            height: fit-content;
+        }
+        .price {
+            font-size: 24px;
+            margin: 24px 0;
+        }
+        .options-group {
+            margin-bottom: 32px;
+        }
+        .options-title {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+        .color-swatch {
+            display: flex;
+            gap: 12px;
+        }
+        .swatch {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            border: 1px solid #ddd;
+            cursor: pointer;
+            padding: 2px;
+        }
+        .swatch-inner {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+        }
+        .swatch.active {
+            border-color: var(--primary-black);
+        }
+        .size-grid {
+            display: flex;
+            gap: 12px;
+        }
+        .size-btn {
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--border-color);
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+        .size-btn:hover, .size-btn.active {
+            background: var(--primary-black);
+            color: white;
+            border-color: var(--primary-black);
+        }
+        .tabs {
+            margin-top: 64px;
+            border-top: 1px solid var(--border-color);
+        }
+        .tab-headers {
+            display: flex;
+            gap: 40px;
+            padding: 24px 0;
+        }
+        .tab-header {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            cursor: pointer;
+            color: #888;
+        }
+        .tab-header.active {
+            color: var(--primary-black);
+        }
+        .tab-content {
+            padding-bottom: 64px;
+            font-size: 15px;
+            color: var(--text-grey);
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo"><a href="index.html">AURA</a></div>
+        <nav>
+            <ul>
+                <li><a href="products.html">所有系列</a></li>
+                <li><a href="#">女裝</a></li>
+                <li><a href="#">男裝</a></li>
+                <li><a href="#">配飾</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <span>🔍</span>
+            <span>👤</span>
+            <span>🛒</span>
+        </div>
+    </header>
+
+    <main class="container" style="padding-bottom: 128px;">
+        <div class="detail-container">
+            <!-- Left: Images -->
+            <div class="image-gallery">
+                <div class="main-img">
+                    <img src="img/prod_blazer.png" alt="Blazer">
+                </div>
+                <div class="thumb-row">
+                    <div class="thumb active"><img src="img/prod_blazer.png"></div>
+                    <div class="thumb"><img src="img/cat_men.png"></div>
+                    <div class="thumb"><img src="img/prod_blazer.png"></div>
+                </div>
+            </div>
+
+            <!-- Right: Info -->
+            <div class="info-col">
+                <p class="label-caps" style="color: #888;">Outerwear</p>
+                <h1 style="font-size: 32px; margin-top: 8px;">AURA 經典修身西裝外套</h1>
+                <p class="price">NT$ 3,580</p>
+
+                <div class="options-group">
+                    <p class="options-title">顏色: 質感黑</p>
+                    <div class="color-swatch">
+                        <div class="swatch active"><div class="swatch-inner" style="background: #1A1A1A;"></div></div>
+                        <div class="swatch"><div class="swatch-inner" style="background: #757575;"></div></div>
+                    </div>
+                </div>
+
+                <div class="options-group">
+                    <p class="options-title">尺寸</p>
+                    <div class="size-grid">
+                        <div class="size-btn">S</div>
+                        <div class="size-btn active">M</div>
+                        <div class="size-btn">L</div>
+                        <div class="size-btn">XL</div>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 16px; margin-top: 40px;">
+                    <button class="btn btn-dark" style="flex: 1; padding: 20px;">加入購物車</button>
+                    <button class="btn" style="color: black; border-color: black; padding: 20px;">🤍</button>
+                </div>
+
+                <div class="tabs">
+                    <div class="tab-headers">
+                        <span class="tab-header active">設計細節</span>
+                        <span class="tab-header">材質保養</span>
+                        <span class="tab-header">運送退貨</span>
+                    </div>
+                    <div class="tab-content">
+                        這款西裝外套採用頂級羊毛混紡材質，展現細膩的紋理與優雅的光澤。極簡的雙鈕釦設計與精準的修身剪裁，無論是商務場合還是休閒搭配，都能完美襯托您的從容氣質。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Products -->
+        <section style="border-top: 1px solid var(--border-color); margin-top: 128px;">
+            <h2 class="section-title" style="margin-bottom: 48px; font-size: 24px;">搭配推薦</h2>
+            <div class="products-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <div class="product-card">
+                    <div class="product-img-wrapper"><img src="img/cat_men.png"></div>
+                    <div class="product-info"><p class="product-name">絲綢感立領襯衫</p><p class="product-price">NT$ 1,880</p></div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrapper"><img src="img/prod_blazer.png"></div>
+                    <div class="product-info"><p class="product-name">羊毛混紡西裝長褲</p><p class="product-price">NT$ 2,280</p></div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrapper"><img src="img/cat_acc.png"></div>
+                    <div class="product-info"><p class="product-name">手工皮革簡約手袋</p><p class="product-price">NT$ 4,280</p></div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrapper"><img src="img/cat_acc.png"></div>
+                    <div class="product-info"><p class="product-name">經典皮革莫卡辛鞋</p><p class="product-price">NT$ 3,280</p></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="color: white; margin-bottom: 24px;">AURA</div>
+                    <p style="font-size: 14px; color: #888; line-height: 2;">探索極簡美學，定義您的獨格。</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AURA Fashion. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

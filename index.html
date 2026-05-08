@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA Fashion | 高端極簡服飾</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script> <!-- Placeholder for icons -->
+    <style>
+        /* Extra small fixes for the demo */
+        .header-icons i { cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo"><a href="index.html">AURA</a></div>
+        <nav>
+            <ul>
+                <li><a href="products.html">所有系列</a></li>
+                <li><a href="products.html">女裝</a></li>
+                <li><a href="products.html">男裝</a></li>
+                <li><a href="products.html">配飾</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <span>🔍</span>
+            <span>👤</span>
+            <span>🛒</span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="padding: 0;">
+        <img src="img/hero.png" alt="Summer Collection" class="hero-img">
+        <div class="hero-content">
+            <p class="label-caps" style="color: rgba(255,255,255,0.8); margin-bottom: 16px;">New Collection 2026</p>
+            <h1>探索你的獨特風格</h1>
+            <a href="products.html" class="btn">立即探索</a>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="container">
+        <div class="categories-grid">
+            <div class="category-card" onclick="location.href='products.html'">
+                <img src="img/cat_women.png" alt="Women">
+                <div class="category-overlay">
+                    <p class="label-caps">Women's Collection</p>
+                    <h2>女裝系列</h2>
+                </div>
+            </div>
+            <div class="category-card" onclick="location.href='products.html'">
+                <img src="img/cat_men.png" alt="Men">
+                <div class="category-overlay">
+                    <p class="label-caps">Men's Collection</p>
+                    <h2>男裝系列</h2>
+                </div>
+            </div>
+            <div class="category-card" onclick="location.href='products.html'">
+                <img src="img/cat_acc.png" alt="Accessories">
+                <div class="category-overlay">
+                    <p class="label-caps">Accessories</p>
+                    <h2>經典配飾</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="container">
+        <h2 class="section-title">本週熱銷</h2>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" onclick="location.href='product-detail.html'">
+                <div class="product-img-wrapper">
+                    <img src="img/prod_blazer.png" alt="Blazer">
+                </div>
+                <div class="product-info">
+                    <p class="product-name">AURA 經典修身西裝外套</p>
+                    <p class="product-price">NT$ 3,580</p>
+                </div>
+            </div>
+            <!-- Product 2 (Reuse images or placeholders for demo) -->
+            <div class="product-card" onclick="location.href='product-detail.html'">
+                <div class="product-img-wrapper">
+                    <img src="img/cat_women.png" alt="Dress">
+                </div>
+                <div class="product-info">
+                    <p class="product-name">亞麻混紡極簡洋裝</p>
+                    <p class="product-price">NT$ 2,480</p>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card" onclick="location.href='product-detail.html'">
+                <div class="product-img-wrapper">
+                    <img src="img/cat_men.png" alt="Shirt">
+                </div>
+                <div class="product-info">
+                    <p class="product-name">絲綢感立領襯衫</p>
+                    <p class="product-price">NT$ 1,880</p>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card" onclick="location.href='product-detail.html'">
+                <div class="product-img-wrapper">
+                    <img src="img/cat_acc.png" alt="Bag">
+                </div>
+                <div class="product-info">
+                    <p class="product-name">手工皮革簡約手袋</p>
+                    <p class="product-price">NT$ 4,280</p>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 64px;">
+            <a href="products.html" class="btn btn-dark" style="color: white; border-color: black;">查看更多商品</a>
+        </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section style="background: #F2F0F0;">
+        <div class="container story-content">
+            <p class="label-caps" style="color: var(--accent-gold);">Our Philosophy</p>
+            <h2 style="margin-top: 16px;">關於 AURA</h2>
+            <p>
+                AURA 誕生於對極簡主義與高品質工藝的熱愛。我們相信，真正的奢華不在於繁複的裝飾，而是在於剪裁的精準、材質的純粹以及穿著時的自在感。每一件 AURA 的單品都是在我們的「數位工坊」中精心雕琢而成，旨在為現代都市人提供永不過時的衣櫥基礎。
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="color: white; margin-bottom: 24px;">AURA</div>
+                    <p style="font-size: 14px; color: #888; line-height: 2;">
+                        探索極簡美學，定義您的獨格。
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速連結</h4>
+                    <ul>
+                        <li><a href="#">關於我們</a></li>
+                        <li><a href="#">配送資訊</a></li>
+                        <li><a href="#">退換貨政策</a></li>
+                        <li><a href="#">常見問題</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>追蹤我們</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col newsletter">
+                    <h4>訂閱電子報</h4>
+                    <p style="font-size: 12px; color: #666; margin-bottom: 16px;">獲得最新系列與獨家優惠資訊。</p>
+                    <input type="email" placeholder="您的電子郵件地址">
+                    <a href="#" class="label-caps" style="color: white; border-bottom: 1px solid white; padding-bottom: 4px;">立即訂閱</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AURA Fashion. All Rights Reserved.</p>
+                <p>隱私政策 | 服務條款</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
